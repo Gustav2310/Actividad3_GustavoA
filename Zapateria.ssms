@@ -1,6 +1,3 @@
--- Actividad 3: CRUD - Base de datos de la zapatería
--- Ejecutar en SQL Server Management Studio (SSMS)
-
 CREATE DATABASE Zapateria;
 GO
 
